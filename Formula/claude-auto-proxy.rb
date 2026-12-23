@@ -2,7 +2,7 @@ class ClaudeAutoProxy < Formula
   desc "Route Claude Code traffic on macOS through an HTTP or SOCKS5 proxy"
   homepage "https://github.com/choiyounggi/claude-auto-proxy"
   url "https://github.com/choiyounggi/claude-auto-proxy/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "172382f7838886842f5928176079cb995f871ff6d7bdf162f55c42080ce2df06"
+  sha256 "919cfc12c444b631fbc039cb6af2d1d626eb9a146cc23d09d02b84637a61bd0d"
   head "https://github.com/choiyounggi/claude-auto-proxy.git", branch: "main"
 
   depends_on :macos
